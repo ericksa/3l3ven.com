@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "github",
+  "ownerHandle": "steipete",
+  "installedAt": 1791337462910,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "1ada11eb1ea1617a837d4fe6409ddfc36efd833d5795c7b19f321627bad5f469",
+    "integrity": "sha256-GtoR6x6hYXqDfU/mQJ3fw279gz1XlcexnzIWJ7rV9Gk="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "51b28818a6f0359287d5c8244a6fdc59a4ac5504596deb193b28b81832221c86"
+  },
+  "fileTreeSha256": "sha256:41ad9cd8a92b6b49b30b1ee35dc058f5f9619d529f4d76e2ce2ee38a3738887b",
+  "installedVersion": "1.0.0"
+}

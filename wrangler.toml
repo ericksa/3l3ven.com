@@ -1,0 +1,17 @@
+name = "whatsapp-webhook"
+main = "src/index.js"
+compatibility_date = "2023-01-01"
+
+[vars]
+VERIFY_TOKEN = "eca74b8408f3f047236b1de12bab6ee7"
+MISSION_CONTROL_WEBHOOK_URL = "https://3l3ven.com/api/webhook"
+
+[env.production]
+name = "whatsapp-webhook-prod"
+
+[env.staging]
+name = "whatsapp-webhook-staging"
+
+[[kv_namespaces]]
+binding = "WHATSAPP_DATA"
+id = "YOUR_KV_NAMESPACE_ID"
