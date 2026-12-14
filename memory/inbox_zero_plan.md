@@ -54,10 +54,10 @@ Create labels/folders:
 - Newsletter/promotion inbox count < 5 (mostly filtered)
 - Weekly review completed
 
-## Implementation Notes for Agent 11
-- Agent 11 cannot directly access email accounts (no email tool)
+## Implementation Notes for Agent eleven
+- Agent eleven cannot directly access email accounts (no email tool)
 - This plan should be executed by Adam or delegated to an assistant with email access
-- Agent 11 can:
+- Agent eleven can:
   - Draft email templates/responses to be used
   - Create tracking documents for follow-ups
   - Remind Adam to process inbox via iMessage or other approved channels
@@ -66,8 +66,8 @@ Create labels/folders:
 ## Next Steps
 1. Share this plan with Adam for approval
 2. Adam sets up filters/rules in his email client
-3. Agent 11 creates email draft templates (saved as drafts or in memory/)
+3. Agent eleven creates email draft templates (saved as drafts or in memory/)
 4. Establish a daily check-in reminder (e.g., via iMessage) for Adam to process inbox
 
 ---
-*Created: 2026-10-11 by Agent 11*
+*Created: 2026-10-11 by Agent eleven*
